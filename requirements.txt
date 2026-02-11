@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+sentence-transformers
+groq
+python-dotenv
+Pillow
+requests
+faiss-cpu
